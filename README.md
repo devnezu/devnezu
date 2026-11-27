@@ -1,47 +1,51 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Gustavo Rodrigues — Desenvolvedor Full Stack. Sistemas, automações e produtos digitais." />
-</p>
+# Gustavo Rodrigues
 
-<p align="center">
-  <a href="https://gustavo7.dev">Portfólio</a>
-  &nbsp;·&nbsp;
-  <a href="https://iasdsync.com">Conheça o iSync</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:gustavo7.dev@gmail.com">Vamos conversar</a>
-</p>
+**Eu existo para solucionar problemas.**
 
-## Olá, muito prazer!
+Desenvolvedor de software desde 2021, Brasil 🇧🇷
 
-Sou o **Gustavo Rodrigues**, desenvolvedor Full Stack. Desde 2021, construo sistemas web e desktop, aplicativos e automações para facilitar o trabalho de quem usa.
+[Portfólio](https://gustavo7.dev) · [Contato](mailto:gustavo7.dev@gmail.com)
 
-Gosto de entender a operação: como uma igreja prepara um culto, como um sacolão atende no caixa, como uma escola organiza as avaliações. É desse contexto que saem os produtos que desenvolvo, da interface e da API à implantação em produção.
+---
 
-Minha fé cristã faz parte de quem sou e orienta a maneira como quero servir às pessoas com meu trabalho.
+Gosto de entender como as coisas funcionam e, principalmente, descobrir como elas poderiam funcionar melhor.
 
-## O que tenho construído
+Comecei desenvolvendo aplicações web e fui me envolvendo com sistemas desktop, aplicativos mobile, automações, infraestrutura e, mais recentemente, computação de alto desempenho. O que me interessa não é trabalhar com uma linguagem específica, mas encontrar a tecnologia certa para resolver o problema que tenho pela frente.
 
-| Projeto | Para quem e para quê | Conheça |
-| --- | --- | --- |
-| **iSync · 2026** | Ecossistema para igrejas adventistas: cultos, escalas, repertórios, arquivos e apresentações. Web e desktop, com aplicativo Android nativo conectado à mesma API. | [Conheça o iSync](https://iasdsync.com) |
-| **Systemática · 2026** | Calendários avaliativos e fluxos de revisão para a Educação Adventista. Professores preenchem, a coordenação acompanha e as famílias recebem as informações. | [Portal](https://edu.iasdsync.com) |
-| **Brotto · 2026** | PDV visual que funciona offline na loja, integrado aos equipamentos do caixa. Painel web para acompanhar vendas e a operação à distância, mesmo fora do estabelecimento. | [Conheça o Brotto](https://usebrotto.com.br) |
-| **Carecy · 2025** | Plataforma de acompanhamento médico-paciente, com histórico, formulários e rotinas automáticas de comunicação entre consultas. | [Plataforma](https://institutoparducci.carecy.com.br) |
+Gosto de participar de todo o processo: entender a necessidade, pensar na arquitetura, escrever o software, colocar em produção e acompanhar o que acontece quando pessoas reais começam a utilizá-lo.
 
-O **iSync** é o projeto mais especial que desenvolvi até hoje. Nasceu da vontade de modernizar o software usado nas igrejas e apoiar quem serve nelas. Na minha caminhada de fé, acredito que o construí junto com o Espírito Santo.
+Sou cristão adventista, e minha fé faz parte de como enxergo meu trabalho. Quero construir coisas que sejam úteis para as pessoas.
 
-Também desenvolvo sites institucionais e experiências web para clientes. As capturas de tela e os detalhes dos projetos estão no [meu portfólio](https://gustavo7.dev).
+## O que estou construindo
 
-## Tecnologias no meu dia a dia
+**[RustSy](https://github.com/devnezu/RustSy)**  
+Motor computacional open source escrito em Rust. Explora escalonamento adaptativo entre CPU e GPU, fusão de operações, geração de kernels e otimização de memória. Atualmente em alpha, desenvolvido de forma independente com auxílio de IA e benchmarks reproduzíveis.
 
-- **Linguagens:** TypeScript, JavaScript e Kotlin.
-- **Web e aplicativos:** React, Next.js, Electron, Jetpack Compose e Tailwind CSS.
-- **Backend e dados:** Node.js, Express, Fastify, MongoDB, SQLite, Redis e BullMQ.
-- **Integrações e infraestrutura:** WebSocket, Socket.IO, APIs REST, Docker, Linux, Cloudflare, AWS S3 e CI/CD.
+**[iSync](https://iasdsync.com)**  
+Ecossistema de software para igrejas adventistas, pensado para organizar cultos, apresentações, repertórios e o trabalho das equipes. Um projeto que une minha fé e minha profissão.
 
-Tenho interesse em IA generativa e ferramentas para desenvolvedores. Também contribuí para o projeto open source [Google Gemini CLI](https://github.com/google-gemini/gemini-cli).
+**[Brotto](https://usebrotto.com.br)**  
+Sistema de ponto de venda para hortifrutis, com operação offline, integração com equipamentos de caixa e gestão da operação. Nasceu de uma necessidade real do comércio familiar.
 
-## Vamos conversar
+**[Systemática](https://edu.iasdsync.com)**  
+Plataforma para organizar calendários avaliativos, revisões e aprovações na Educação Adventista.
 
-Se você tem uma ideia ou um processo que precisa funcionar melhor, podemos começar por uma conversa.
+**[Carecy](https://institutoparducci.carecy.com.br)**  
+Software de acompanhamento médico-paciente, com formulários, históricos e automações.
 
-[**gustavo7.dev**](https://gustavo7.dev) · [**gustavo7.dev@gmail.com**](mailto:gustavo7.dev@gmail.com)
+## Engenharia e interesses
+
+Meu trabalho passa por TypeScript, JavaScript, Rust e Kotlin; React, Node.js, Electron e Jetpack Compose; Redis, MongoDB, SQLite e infraestrutura Linux.
+
+Tenho explorado computação heterogênea, CUDA, SIMD, compiladores, sistemas distribuídos, automação e inteligência artificial aplicada à engenharia de software.
+
+Também contribuo com software open source, incluindo uma contribuição ao [Google Gemini CLI](https://github.com/google-gemini/gemini-cli).
+
+---
+
+### In English
+
+I'm a Brazilian software developer building systems, tools and digital products since 2021. I enjoy understanding real-world problems and taking software from an idea to production. My current interests include systems engineering, heterogeneous computing, performance optimization and open source.
+
+[gustavo7.dev](https://gustavo7.dev) · [RustSy](https://github.com/devnezu/RustSy)
+
