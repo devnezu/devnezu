@@ -1,6 +1,6 @@
 # Gustavo Rodrigues
 
-**Eu existo para solucionar problemas.**
+**Um dos meus propósitos é usar a tecnologia para solucionar problemas reais.**
 
 Desenvolvedor de software desde 2021, Brasil 🇧🇷
 
@@ -26,20 +26,6 @@ Ecossistema de software para igrejas adventistas, pensado para organizar cultos,
 
 **[Brotto](https://usebrotto.com.br)**  
 Sistema de ponto de venda para hortifrutis, com operação offline, integração com equipamentos de caixa e gestão da operação. Nasceu de uma necessidade real do comércio familiar.
-
-**[Systemática](https://edu.iasdsync.com)**  
-Plataforma para organizar calendários avaliativos, revisões e aprovações na Educação Adventista.
-
-**[Carecy](https://institutoparducci.carecy.com.br)**  
-Software de acompanhamento médico-paciente, com formulários, históricos e automações.
-
-## Engenharia e interesses
-
-Meu trabalho passa por TypeScript, JavaScript, Rust e Kotlin; React, Node.js, Electron e Jetpack Compose; Redis, MongoDB, SQLite e infraestrutura Linux.
-
-Tenho explorado computação heterogênea, CUDA, SIMD, compiladores, sistemas distribuídos, automação e inteligência artificial aplicada à engenharia de software.
-
-Também contribuo com software open source, incluindo uma contribuição ao [Google Gemini CLI](https://github.com/google-gemini/gemini-cli).
 
 ---
 
